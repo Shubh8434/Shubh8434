@@ -14,9 +14,9 @@
 ### 👨‍🎓 About me
 
 - 🎓 Master of Science in Applied Computing (MScAC) student, Department of Computer Science, **University of Toronto** (started Sep 2026)
-- 🔍 Actively seeking an **Applied Research Internship for Summer 2027** in Multimodal Learning, LLM Evaluation, and Agentic AI, with emphasis on reasoning, reinforcement learning, and reliable real-world deployment
+- 🔍 Actively seeking an **Applied Research Internship for Summer 2027** in Multimodal Learning, LLM Reasoning & Evaluation, and Agentic AI, with emphasis on reasoning, reinforcement learning, and reliable real-world deployment
 - 🏅 B.E. (Hons.) in Computer Science & Engineering, **Panjab University**, Department Rank 1 (CGPA 9.23/10)
-- 📄 6 peer-reviewed papers, including **EMNLP 2025**, **ECIR 2023**, **ICDAR 2024**, and *Computers & Security*, with 230+ citations
+- 📄 6 peer-reviewed papers, including **EMNLP 2025**, **ECIR 2023**, **ICDAR 2024**, and *Computers & Security*, with 300+ citations
 - 🤝 Past research collaborations: CMU, NUS, IIT Patna (ACM IKDD Research Intern), Jadavpur University, IIT (BHU) Varanasi, IIT Kharagpur
 - 💼 Previously Machine Learning Engineer I at **Recursive Softpro**, building:
   - AI-powered drone survey analytics and a conversational GIS chatbot
