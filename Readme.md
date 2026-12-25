@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shubham Sharma</h1>
-<h3 align="center">MScAC @ University of Toronto | Multimodal Learning · LLM Evaluation · Agentic AI</h3>
+<h3 align="center">MScAC @ University of Toronto | Multimodal Learning · LLM Reasoning & Evaluation · Agentic AI</h3>
 
 <p align="center">
   <a href="https://shubh8434.github.io/">🌐 Website</a> •
